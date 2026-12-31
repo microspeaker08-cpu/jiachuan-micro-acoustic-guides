@@ -1,6 +1,6 @@
 # Jiachuan Micro-Acoustic Engineering Guides
 
-Practical selection and troubleshooting notes for miniature speakers and enclosed BOX speakers, maintained by Changzhou Jiachuan Electronics Co., Ltd.
+Practical selection and troubleshooting notes for miniature speakers, enclosed BOX speakers and electret microphones, maintained by Changzhou Jiachuan Electronics Co., Ltd.
 
 Start with the available mounting space, electrical drive, connection method and acoustic test conditions. Similar dimensions, impedance or power ratings do not establish interchangeability.
 
@@ -13,6 +13,7 @@ Start with the available mounting space, electrical drive, connection method and
 | Consider a thinner BOX with a larger footprint | JC-SPK3520-BOX01-8R1W-W | [01 - Footprint and thickness](guides/01-24x15-vs-35x20-8ohm-1w-box-speakers.md) | [35 × 20 mm model](https://jiachuan-elec.com/en/products/jc-spk3520-box01-8r1w-w/) |
 | Compare 1511 spring contacts with solder pads | JC-SPK1511-MF02-8R0P7W-SC / JC-SPK1511-MF03-8R1W | [02 - Assembly interfaces](guides/02-1511-solder-pads-vs-spring-contacts.md) | [MF02](https://jiachuan-elec.com/en/products/jc-spk1511-mf02-8r0p7w-sc/) / [MF03](https://jiachuan-elec.com/en/products/jc-spk1511-mf03-8r1w/) |
 | Investigate low volume after sealing or cooling | Device cavity, speaker and assembly | [03 - Air-pressure troubleshooting](guides/03-sealed-enclosure-air-pressure-troubleshooting.md) | [Official engineering article](https://jiachuan-elec.com/blog/speaker-low-volume-after-sealing-air-pressure/) |
+| Compare electret microphone sensitivity and port layouts | JC-MIC6027-UNI01 / JC-MIC9750-UNI01 | [04 - ECM selection and test checklist](guides/04-ecm-selection-and-test-conditions-checklist.md) | [ECM engineering guide](https://jiachuan-elec.com/blog/electret-condenser-microphone-selection-bias-circuit/) |
 
 ## Official reference directory
 
